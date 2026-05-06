@@ -1,0 +1,19 @@
+{
+    "name": "myazji/elancer-book-lib",
+    "description": "book lib to practice php with elancer",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mohammed Yazji",
+            "email": "mw.alyazji@icloud.com"
+        }
+    ],
+    "require": {
+        "nesbot/carbon": "^3.11"
+    }
+}
